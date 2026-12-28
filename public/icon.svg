@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#3730a3" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <!-- Background squircle -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  <!-- Subtle inner border -->
+  <rect x="4" y="4" width="504" height="504" rx="124" fill="none" stroke="#ffffff" stroke-width="4" stroke-opacity="0.15" />
+  
+  <!-- Modern clean ₹ symbol centered -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="36">
+    <!-- Top horizontal bar -->
+    <path d="M168 152h176" />
+    <!-- Second horizontal bar -->
+    <path d="M168 212h176" />
+    <!-- Vertical stem & top curve -->
+    <path d="M232 152v60c0 0 76 0 76 64 0 56-68 64-88 64h-32" />
+    <!-- Diagonal leg -->
+    <path d="M216 340l108 116" />
+  </g>
+</svg>

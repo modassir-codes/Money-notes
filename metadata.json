@@ -1,0 +1,7 @@
+{
+  "name": "Money Notes",
+  "description": "Simple. Private. Offline. Track your borrowed and lent money without an account or internet connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
